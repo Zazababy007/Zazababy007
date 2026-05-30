@@ -1,16 +1,15 @@
-## Hi there 👋
+👋 Hi there, I'm Chinaza
 
-<!--
-**Zazababy007/Zazababy007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering Student passionate about building web apps,solving data problems and living a soft life.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on: A medecine authenticator using BarCode Scanner that integrates with NAFDAC 
+- 🌱 I’m currently learning: Data Science and analysis
+- 📫 How to reach me: chinazapamela30@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🚀 My Tools & Tech Stack
+- Languages: Python,HTML, CSS, JavaScript
+- Frameworks: React
+- Tools: Git, VS Code, Excel
+
+
+
